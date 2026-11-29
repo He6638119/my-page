@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>今晚几点睡</title>
+<meta name="description" content="今晚几点睡：一个由你的选择推进的夜晚。左边是防熬夜倡议，右边是今晚的故事。" />
+<link rel="preload" as="image" href="assets/lv0.jpg" />
+<link rel="stylesheet" href="css/main.css" />
+<link rel="stylesheet" href="css/h5.css" />
+</head>
+<body data-view="right">
+<div class="page">
+  <header class="site-head">
+    <p class="site-kicker">互动叙事 · 一个关于夜晚的选择</p>
+    <h1 class="site-title">今晚几点睡</h1>
+    <p class="site-sub">每一次点击，都会把今晚推向不同的走向。</p>
+  </header>
+
+  <div class="mobile-bar" role="tablist" aria-label="切换左右板块">
+    <button class="mb-btn" data-view="left" role="tab" aria-selected="false">倡议页</button>
+    <button class="mb-btn is-active" data-view="right" role="tab" aria-selected="true">互动版</button>
+  </div>
+
+  <main class="stage">
+    <!-- ============ 左：静态滑动倡议 ============ -->
+    <section class="phone-col" data-panel="left" aria-label="防熬夜倡议，只读滑动">
+      <div class="phone-slot">
+        <div class="phone phone--left">
+          <div class="statusbar statusbar--light">
+            <span class="sb-time">23:00</span>
+            <span class="sb-right"><i></i><i></i><i></i></span>
+          </div>
+
+          <div class="left-scroll" id="leftScroll">
+            <section class="lpage lpage--cover">
+              <div class="cover-bg" style="background-image:url(assets/cover.jpg)"></div>
+              <div class="cover-veil"></div>
+              <div class="lpage-inner">
+                <span class="cover-tag">倡议宣传</span>
+                <div class="cover-copy">
+                  <h2 class="cover-title">防熬夜健康倡议</h2>
+                  <p class="cover-sub">规律作息，远离熬夜伤害</p>
+                </div>
+                <div class="scroll-hint" aria-hidden="true"><span>向上滑动</span><i></i></div>
+              </div>
+            </section>
+
+            <section class="lpage lpage--harms">
+              <div class="lpage-inner">
+                <p class="lpage-kicker">PART 02</p>
+                <h2 class="lpage-title">熬夜的六大危害</h2>
+                <ul class="harm-list">
+                  <li class="fade-item"><span class="harm-num">01</span><span class="harm-text">损伤视力，眼干易疲劳</span></li>
+                  <li class="fade-item"><span class="harm-num">02</span><span class="harm-text">记忆力下降，注意力涣散</span></li>
+                  <li class="fade-item"><span class="harm-num">03</span><span class="harm-text">内分泌紊乱，皮肤变差</span></li>
+                  <li class="fade-item"><span class="harm-num">04</span><span class="harm-text">免疫力降低，更容易生病</span></li>
+                  <li class="fade-item"><span class="harm-num">05</span><span class="harm-text">情绪敏感，容易烦躁焦虑</span></li>
+                  <li class="fade-item"><span class="harm-num">06</span><span class="harm-text">加重心脏负担，增加健康风险</span></li>
+                </ul>
+                <p class="lpage-hint fade-item">坚持规律作息，是对身体最基础的照顾</p>
+              </div>
+            </section>
+
+            <section class="lpage lpage--expert">
+              <div class="lpage-inner">
+                <p class="lpage-kicker">PART 03</p>
+                <h2 class="lpage-title">专家建议</h2>
+                <div class="expert-art fade-item"><img src="assets/desk.jpg" alt="深夜书桌与台灯" /></div>
+                <div class="expert-card fade-item">
+                  <span class="quote-mark" aria-hidden="true">“</span>
+                  <p class="expert-text">成年人尽量 23 点前入睡，保证 7—8 小时睡眠。长期熬夜会给身体带来不可逆的损耗。</p>
+                  <p class="expert-text">重视睡眠，善待自己。</p>
+                  <div class="expert-badge"><b>23:00</b><span>建议入睡时间</span></div>
+                </div>
+                <p class="lpage-hint fade-item">—— 健康睡眠倡导计划</p>
+              </div>
+            </section>
+
+            <section class="lpage lpage--end">
+              <div class="end-bg" style="background-image:url(assets/sky-moon.jpg)"></div>
+              <div class="end-veil"></div>
+              <div class="lpage-inner">
+                <h2 class="end-title fade-item">谢谢观看</h2>
+                <p class="end-sub fade-item">规律作息，从今晚开始</p>
+                <p class="end-note fade-item">倡议宣传 · 完</p>
+              </div>
+            </section>
+          </div>
+
+          <div class="left-dots" id="leftDots" aria-hidden="true">
+            <i class="is-on"></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </div>
+      <p class="col-label"><span class="col-dot col-dot--left"></span>防熬夜倡议 · 只读滑动</p>
+    </section>
+
+    <!-- ============ 右：交互主线 ============ -->
+    <section class="phone-col" data-panel="right" aria-label="今晚几点睡，点击驱动剧情">
+      <div class="phone-slot">
+        <div class="phone phone--right" id="rightPhone" data-level="0" data-screen="start" style="--dim:.03;--glow:0">
+          <div class="statusbar statusbar--dark">
+            <span class="sb-time" id="sbTime">23:00</span>
+            <span class="sb-right"><i></i><i></i><i></i></span>
+          </div>
+
+          <div class="night-rail" aria-hidden="true">
+            <span class="nr-track"><b id="railFill"></b><i id="railDot"></i></span>
+            <span class="nr-label" id="railLabel">距天亮 7h</span>
+          </div>
+
+          <div class="scene-stack" aria-hidden="true">
+            <div class="scene-layer is-on" id="sceneA" style="background-image:url(assets/lv0.jpg)"></div>
+            <div class="scene-layer" id="sceneB"></div>
+          </div>
+          <div class="scene-tint" aria-hidden="true"></div>
+          <div class="darkness" aria-hidden="true"></div>
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="ambient" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="vignette" aria-hidden="true"></div>
+
+          <div class="mood-chip" id="moodChip"><i></i><span>状态 · 精神饱满</span></div>
+
+          <div class="screens">
+            <!-- P0 开场 -->
+            <section class="screen is-active" data-screen="start">
+              <div class="start-head">
+                <p class="eyebrow">深夜 · 卧室</p>
+                <h1 class="start-title">今晚几点睡？</h1>
+                <p class="start-sub">你的选择，会决定今晚的故事</p>
+              </div>
+              <div class="start-foot">
+                <button class="btn btn--primary btn--block" id="btnStart" type="button">开始体验</button>
+                <p class="micro">约 2 分钟起 · 不选睡觉，就会一直陪你到天亮</p>
+              </div>
+            </section>
+
+            <!-- P1 选入睡时间 -->
+            <section class="screen" data-screen="time">
+              <p class="ghost-clock" aria-hidden="true"><span id="ghostClock">23:00</span><i>准备上床</i></p>
+              <div class="sheet">
+                <p class="eyebrow">第一步 · 选择入睡时间</p>
+                <h2 class="sheet-title">你打算几点上床？</h2>
+                <p class="sheet-sub">点一下时间，整间屋子会跟着变暗</p>
+                <div class="time-grid" id="timeGrid"></div>
+                <p class="time-hint" id="timeHint">选一个时间，看看今晚会变成什么样</p>
+                <button class="btn btn--primary btn--block" id="btnToQuiz" type="button" disabled>继续</button>
+              </div>
+            </section>
+
+            <!-- 情景题 -->
+            <section class="screen" data-screen="quiz">
+              <div class="sheet sheet--quiz">
+                <div class="q-top">
+                  <span class="q-step" id="qStep">第 1 幕</span>
+                  <div class="q-energy" title="今晚剩余的精力">
+                    <span>精力</span>
+                    <i class="q-energy-track"><b id="energyFill" style="width:100%"></b></i>
+                  </div>
+                </div>
+                <p class="q-scene" aria-hidden="true"><i></i><span id="qSceneText">卧室 · 手机还亮着</span></p>
+                <p class="q-branch" id="qBranch" hidden></p>
+                <h2 class="q-title" id="qTitle" aria-live="polite"></h2>
+                <div class="q-options" id="qOptions"></div>
+              </div>
+            </section>
+
+            <!-- 剧情片段 -->
+            <section class="screen" data-screen="beat">
+              <div class="sheet sheet--beat" id="beatSheet">
+                <p class="eyebrow" id="beatKicker">夜晚 · 片段</p>
+                <p class="beat-meta" id="beatMeta"></p>
+                <p class="beat-text" id="beatText"></p>
+                <div class="beat-foot">
+                  <i class="beat-line"><b></b></i>
+                  <button class="beat-next" id="btnBeatNext" type="button">继续</button>
+                </div>
+              </div>
+            </section>
+
+            <!-- 终章：收尾 -->
+            <section class="screen screen--finale" data-screen="finale">
+              <div class="sheet sheet--finale">
+                <p class="eyebrow" id="finaleKicker">终章 · 天亮了</p>
+                <h2 class="sheet-title" id="finaleTitle">这一晚，怎么结束</h2>
+                <p class="finale-sub" id="finaleSub"></p>
+                <div class="finale-recap" id="finaleRecap"></div>
+                <p class="finale-line" id="finaleLine"></p>
+                <div class="finale-foot">
+                  <button class="btn btn--primary btn--block" id="btnFinaleNext" type="button">领取通行证</button>
+                </div>
+              </div>
+            </section>
+
+            <!-- 通行证 -->
+            <section class="screen screen--result" data-screen="result">
+              <div class="result-head">
+                <p class="eyebrow" id="resultKicker">今晚的走向</p>
+                <h2 class="result-title" id="resultTitle">我的早睡通行证</h2>
+                <p class="result-sub" id="resultSub"></p>
+              </div>
+              <div class="card-holder" id="cardHolder"></div>
+              <div class="result-actions">
+                <button class="btn btn--ghost" id="btnReplay" type="button">🔁 重新玩一次</button>
+                <button class="btn btn--primary" id="btnShare" type="button">📤 分享通行证</button>
+              </div>
+            </section>
+          </div>
+
+          <div class="chapter" id="chapter" aria-hidden="true">
+            <p class="chapter-no" id="chapterNo">第 1 幕</p>
+            <h2 class="chapter-title" id="chapterTitle"></h2>
+            <p class="chapter-sub" id="chapterSub"></p>
+          </div>
+
+          <div class="toast" id="toast" role="status"></div>
+        </div>
+      </div>
+      <p class="col-label"><span class="col-dot col-dot--right"></span>今晚几点睡 · 点击驱动</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">左边是倡议，右边是今晚 · 所有选择只留在这一晚，刷新即清空</footer>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>

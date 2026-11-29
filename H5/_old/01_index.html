@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>今晚几点睡 · 左右对照 H5</title>
+<meta name="description" content="左边是一份划完就忘的防熬夜倡议，右边是一个由你的选择推进的夜晚。同一种夜晚，两种叙事。" />
+<link rel="stylesheet" href="css/main.css" />
+<link rel="stylesheet" href="css/h5.css" />
+</head>
+<body data-view="right">
+<div class="page">
+  <header class="site-head">
+    <p class="site-kicker">左右对照 · 睡眠叙事实验</p>
+    <h1 class="site-title">今晚几点睡</h1>
+    <p class="site-sub">左边是一份划完就忘的倡议书，右边是一个会记住你选择的夜晚。</p>
+  </header>
+
+  <div class="mobile-bar" role="tablist" aria-label="切换左右板块">
+    <button class="mb-btn" data-view="left" role="tab" aria-selected="false">倡议页</button>
+    <button class="mb-btn is-active" data-view="right" role="tab" aria-selected="true">互动版</button>
+  </div>
+
+  <main class="stage">
+    <!-- ============ 左：静态滑动倡议 ============ -->
+    <section class="phone-col" data-panel="left" aria-label="防熬夜倡议，只读滑动">
+      <div class="phone-slot">
+        <div class="phone phone--left">
+          <div class="statusbar statusbar--light">
+            <span class="sb-time">23:00</span>
+            <span class="sb-right"><i></i><i></i><i></i></span>
+          </div>
+
+          <div class="left-scroll" id="leftScroll">
+            <section class="lpage lpage--cover">
+              <div class="lpage-inner">
+                <span class="cover-tag">倡议宣传</span>
+                <div class="cover-art" aria-hidden="true">
+                  <div class="moon"><i></i><i></i><i></i></div>
+                  <div class="stars">
+                    <i style="left:18%;top:22%"></i><i style="left:74%;top:16%"></i>
+                    <i style="left:62%;top:44%"></i><i style="left:28%;top:52%"></i>
+                    <i style="left:86%;top:58%"></i><i style="left:12%;top:70%"></i>
+                  </div>
+                  <svg class="sleeper" viewBox="0 0 260 150" aria-hidden="true">
+                    <ellipse cx="132" cy="139" rx="98" ry="7" fill="#d6e7f5" />
+                    <rect x="36" y="104" width="192" height="28" rx="10" fill="#dbeaf7" />
+                    <rect x="30" y="88" width="204" height="20" rx="9" fill="#f7fbff" />
+                    <rect x="30" y="104" width="204" height="8" rx="4" fill="#eaf4fc" />
+                    <rect x="44" y="64" width="54" height="26" rx="13" fill="#ffffff" stroke="#dbeafa" />
+                    <circle cx="94" cy="72" r="17" fill="#f8ddc7" />
+                    <path d="M77 72a17 17 0 0 1 34 0c-6-9-10-12-17-12s-11 3-17 12z" fill="#6d93b7" />
+                    <path d="M85 74q4 3 8 0" stroke="#6d93b7" stroke-width="2" fill="none" stroke-linecap="round" />
+                    <path d="M97 74q4 3 8 0" stroke="#6d93b7" stroke-width="2" fill="none" stroke-linecap="round" />
+                    <path d="M90 82q4 3 8 0" stroke="#e0a58d" stroke-width="2" fill="none" stroke-linecap="round" />
+                    <path d="M106 88q0-22 24-22h62q18 0 18 18v4z" fill="#cfe5f6" />
+                    <path d="M118 88q4-12 18-14" stroke="#bcd9ee" stroke-width="2.5" fill="none" stroke-linecap="round" />
+                    <path d="M150 74h56" stroke="#e2f1fb" stroke-width="2" stroke-linecap="round" />
+                    <text x="120" y="56" fill="#8fb9d8" font-size="13" font-weight="700">Z</text>
+                    <text x="132" y="44" fill="#a4c8e1" font-size="10" font-weight="700">z</text>
+                    <text x="141" y="35" fill="#b9d5e9" font-size="8" font-weight="700">z</text>
+                  </svg>
+                </div>
+                <h2 class="cover-title">防熬夜健康倡议</h2>
+                <p class="cover-sub">规律作息，远离熬夜伤害</p>
+                <div class="scroll-hint" aria-hidden="true"><span>向上滑动</span><i></i></div>
+              </div>
+            </section>
+
+            <section class="lpage lpage--harms">
+              <div class="lpage-inner">
+                <p class="lpage-kicker">PART 02</p>
+                <h2 class="lpage-title">熬夜的六大危害</h2>
+                <ul class="harm-list">
+                  <li class="fade-item"><span class="harm-num">01</span><span class="harm-text">损伤视力，眼干易疲劳</span></li>
+                  <li class="fade-item"><span class="harm-num">02</span><span class="harm-text">记忆力下降，注意力涣散</span></li>
+                  <li class="fade-item"><span class="harm-num">03</span><span class="harm-text">内分泌紊乱，皮肤变差</span></li>
+                  <li class="fade-item"><span class="harm-num">04</span><span class="harm-text">免疫力降低，更容易生病</span></li>
+                  <li class="fade-item"><span class="harm-num">05</span><span class="harm-text">情绪敏感，容易烦躁焦虑</span></li>
+                  <li class="fade-item"><span class="harm-num">06</span><span class="harm-text">加重心脏负担，增加健康风险</span></li>
+                </ul>
+                <p class="lpage-hint fade-item">坚持规律作息，是对身体最基础的照顾</p>
+              </div>
+            </section>
+
+            <section class="lpage lpage--expert">
+              <div class="lpage-inner">
+                <p class="lpage-kicker">PART 03</p>
+                <h2 class="lpage-title">专家建议</h2>
+                <div class="expert-card fade-item">
+                  <span class="quote-mark" aria-hidden="true">“</span>
+                  <p class="expert-text">成年人尽量 23 点前入睡，保证 7—8 小时睡眠。长期熬夜会给身体带来不可逆的损耗。</p>
+                  <p class="expert-text">重视睡眠，善待自己。</p>
+                  <div class="expert-badge"><b>23:00</b><span>建议入睡时间</span></div>
+                </div>
+                <p class="lpage-hint fade-item">—— 健康睡眠倡导计划</p>
+              </div>
+            </section>
+
+            <section class="lpage lpage--end">
+              <div class="lpage-inner">
+                <div class="end-stars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                <h2 class="end-title fade-item">谢谢观看</h2>
+                <p class="end-sub fade-item">规律作息，从今晚开始</p>
+                <p class="end-note fade-item">倡议宣传 · 完</p>
+              </div>
+            </section>
+          </div>
+
+          <div class="left-dots" id="leftDots" aria-hidden="true">
+            <i class="is-on"></i><i></i><i></i><i></i>
+          </div>
+        </div>
+      </div>
+      <p class="col-label"><span class="col-dot col-dot--left"></span>防熬夜倡议 · 只读滑动</p>
+    </section>
+
+    <!-- ============ 右：交互主线 ============ -->
+    <section class="phone-col" data-panel="right" aria-label="今晚几点睡，点击驱动剧情">
+      <div class="phone-slot">
+        <div class="phone phone--right" id="rightPhone" data-level="0" data-screen="start" style="--dim:.03;--glow:0">
+          <div class="statusbar statusbar--dark">
+            <span class="sb-time" id="sbTime">23:00</span>
+            <span class="sb-right"><i></i><i></i><i></i></span>
+          </div>
+
+          <div class="scene" aria-hidden="true">
+            <svg class="room" viewBox="0 0 375 667" preserveAspectRatio="xMidYMax meet">
+              <defs>
+                <linearGradient id="wallG" x1="0" y1="0" x2="0.2" y2="1">
+                  <stop offset="0" stop-color="#1e283d" />
+                  <stop offset="0.55" stop-color="#182033" />
+                  <stop offset="1" stop-color="#131a28" />
+                </linearGradient>
+                <linearGradient id="nightSky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#101827" />
+                  <stop offset="1" stop-color="#1d2a44" />
+                </linearGradient>
+                <radialGradient id="moonHalo">
+                  <stop offset="0" stop-color="#f9d89c" stop-opacity="0.5" />
+                  <stop offset="0.55" stop-color="#f9d89c" stop-opacity="0.12" />
+                  <stop offset="1" stop-color="#f9d89c" stop-opacity="0" />
+                </radialGradient>
+                <radialGradient id="lampHalo">
+                  <stop offset="0" stop-color="#ffd79a" stop-opacity="0.45" />
+                  <stop offset="0.5" stop-color="#ffb765" stop-opacity="0.14" />
+                  <stop offset="1" stop-color="#ffb765" stop-opacity="0" />
+                </radialGradient>
+                <linearGradient id="lightCone" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#ffcf8a" stop-opacity="0.18" />
+                  <stop offset="1" stop-color="#ffcf8a" stop-opacity="0" />
+                </linearGradient>
+                <linearGradient id="mattressG" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#2f3c58" />
+                  <stop offset="1" stop-color="#222c42" />
+                </linearGradient>
+                <linearGradient id="blanketG" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#39496b" />
+                  <stop offset="1" stop-color="#212b41" />
+                </linearGradient>
+                <linearGradient id="shirtG" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#4b5c80" />
+                  <stop offset="1" stop-color="#33415f" />
+                </linearGradient>
+              </defs>
+
+              <rect width="375" height="667" fill="url(#wallG)" />
+
+              <!-- 窗 -->
+              <g class="win">
+                <rect x="238" y="52" width="106" height="126" rx="14" fill="#0c1322" stroke="#2c3850" stroke-width="2" />
+                <rect x="247" y="61" width="88" height="108" rx="9" fill="url(#nightSky)" />
+                <circle cx="296" cy="96" r="42" fill="url(#moonHalo)" />
+                <circle cx="296" cy="96" r="14" fill="#f9e3ba" />
+                <circle cx="291" cy="92" r="3.2" fill="#e8cb96" opacity="0.55" />
+                <circle cx="300" cy="102" r="2.2" fill="#e8cb96" opacity="0.45" />
+                <circle cx="264" cy="82" r="1.3" fill="#cfd8ea" opacity="0.7" />
+                <circle cx="274" cy="142" r="1" fill="#cfd8ea" opacity="0.45" />
+                <circle cx="323" cy="78" r="1.1" fill="#cfd8ea" opacity="0.55" />
+                <circle cx="318" cy="152" r="1.4" fill="#cfd8ea" opacity="0.4" />
+                <line x1="291" y1="61" x2="291" y2="169" stroke="#243046" stroke-width="2" />
+                <line x1="247" y1="115" x2="335" y2="115" stroke="#243046" stroke-width="2" />
+              </g>
+
+              <!-- 床头灯 -->
+              <g class="lamp">
+                <ellipse classes="cone" />
+                <polygon points="36,306 68,306 116,430 -12,430" fill="url(#lightCone)" />
+                <circle class="lamp-glow" cx="52" cy="304" r="66" fill="url(#lampHalo)" />
+                <circle cx="52" cy="302" r="15" fill="#ffe2ae" />
+                <rect x="49" y="316" width="6" height="22" fill="#3b4863" />
+                <ellipse cx="52" cy="340" rx="15" ry="4" fill="#3b4863" />
+                <rect x="22" y="344" width="62" height="58" rx="9" fill="#232e44" />
+                <rect x="28" y="352" width="50" height="16" rx="5" fill="#2c3a55" />
+              </g>
+
+              <!-- 床 -->
+              <g class="bed">
+                <rect x="66" y="294" width="276" height="96" rx="22" fill="#26314a" />
+                <rect x="78" y="306" width="252" height="72" rx="16" fill="#2c3954" opacity="0.75" />
+                <path d="M58 390h292v28a12 12 0 0 1-12 12H70a12 12 0 0 1-12-12z" fill="url(#mattressG)" />
+                <rect x="78" y="310" width="104" height="54" rx="20" fill="#35435f" />
+                <rect x="86" y="318" width="88" height="38" rx="16" fill="#3c4b6a" opacity="0.8" />
+                <path d="M74 428h260q10 0 10 10v38q0 10-10 10H74q-10 0-10-10v-38q0-10 10-10z" fill="url(#blanketG)" />
+                <path d="M74 432h260" stroke="#45557c" stroke-width="2" opacity="0.55" />
+                <path d="M120 470h150" stroke="#33405c" stroke-width="2" opacity="0.6" stroke-linecap="round" />
+              </g>
+
+              <!-- 主角 -->
+              <g class="char" id="charGroup" transform="translate(99 200) scale(0.7)">
+                <g class="upper">
+                  <path class="torso" d="M92 330V266c0-40 26-66 58-66s58 26 58 66v64z" fill="url(#shirtG)" />
+                  <path class="collar" d="M130 206c6 12 34 12 40 0" fill="none" stroke="#26324a" stroke-width="7" stroke-linecap="round" />
+                  <rect class="neck" x="134" y="170" width="32" height="42" rx="14" fill="#e9c0a5" />
+                  <g class="head">
+                    <circle class="ear" cx="92" cy="134" r="10" fill="#efc7ab" />
+                    <circle class="ear" cx="208" cy="134" r="10" fill="#efc7ab" />
+                    <circle class="face" cx="150" cy="126" r="58" fill="var(--skin,#f8dcc6)" />
+                    <path class="hair" d="M92 126c0-33 26-60 58-60s58 27 58 60c0-13-5-24-13-30-8 10-26 15-45 15s-37-5-45-15c-8 6-13 17-13 30z" fill="#252c40" />
+                    <path class="hair-hi" d="M112 84c8-9 20-14 33-15" fill="none" stroke="#353e59" stroke-width="4" stroke-linecap="round" opacity="0.8" />
+                    <path class="brow" d="M112 106q15-7 30-1" fill="none" stroke="#3b3141" stroke-width="3.2" stroke-linecap="round" opacity="var(--brow,1)" />
+                    <path class="brow" d="M158 105q15-6 30 1" fill="none" stroke="#3b3141" stroke-width="3.2" stroke-linecap="round" opacity="var(--brow,1)" />
+                    <g clip-path="url(#clipEyeL)">
+                      <ellipse cx="126" cy="128" rx="14" ry="11" fill="#fcf8f3" />
+                      <circle cx="127" cy="129" r="7" fill="#2c3141" />
+                      <circle cx="129.4" cy="126" r="2.2" fill="#ffffff" opacity="0.85" />
+                      <g class="lid">
+                        <rect x="110" y="110" width="33" height="34" fill="var(--skin,#f8dcc6)" />
+                        <rect x="110" y="134" width="33" height="3.4" fill="#cf9c83" opacity="var(--lidline,0)" />
+                      </g>
+                    </g>
+                    <g clip-path="url(#clipEyeR)">
+                      <ellipse cx="174" cy="128" rx="14" ry="11" fill="#fcf8f3" />
+                      <circle cx="173" cy="129" r="7" fill="#2c3141" />
+                      <circle cx="175.4" cy="126" r="2.2" fill="#ffffff" opacity="0.85" />
+                      <g class="lid">
+                        <rect x="157" y="110" width="33" height="34" fill="var(--skin,#f8dcc6)" />
+                        <rect x="157" y="134" width="33" height="3.4" fill="#cf9c83" opacity="var(--lidline,0)" />
+                      </g>
+                    </g>
+                    <path class="eye-bag" d="M112 144q14 9 29 1" fill="none" stroke="#c98f7c" stroke-width="2.4" stroke-linecap="round" opacity="var(--bag,.1)" />
+                    <path class="eye-bag" d="M159 145q15 8 29-1" fill="none" stroke="#c98f7c" stroke-width="2.4" stroke-linecap="round" opacity="var(--bag,.1)" />
+                    <ellipse class="cheek" cx="108" cy="142" rx="10" ry="5.5" fill="#ee9f8a" opacity="var(--cheek,.45)" />
+                    <ellipse class="cheek" cx="192" cy="142" rx="10" ry="5.5" fill="#ee9f8a" opacity="var(--cheek,.45)" />
+                    <path class="nose" d="M150 132q5 6-3 9" fill="none" stroke="#d6a288" stroke-width="2.4" stroke-linecap="round" />
+                    <path class="mouth mouth--smile" d="M138 153q12 9 24 0" fill="none" stroke="#b97d6f" stroke-width="2.6" stroke-linecap="round" opacity="var(--mouth-smile,1)" />
+                    <path class="mouth mouth--flat" d="M139 156h22" fill="none" stroke="#b97d6f" stroke-width="2.6" stroke-linecap="round" opacity="var(--mouth-flat,0)" />
+                    <path class="mouth mouth--frown" d="M139 159q11-9 22 0" fill="none" stroke="#b97d6f" stroke-width="2.6" stroke-linecap="round" opacity="var(--mouth-frown,0)" />
+                  </g>
+                  <path class="blanket" d="M62 330v-34c0-26 18-44 42-44h92c24 0 42 18 42 44v34z" fill="url(#blanketG)" />
+                  <path d="M62 300c28-16 148-16 176 0" fill="none" stroke="#4b5d85" stroke-width="2" opacity="0.45" />
+                </g>
+              </g>
+            </svg>
+
+            <div class="phone-glow"></div>
+            <div class="darkness"></div>
+            <div class="vignette"></div>
+          </div>
+
+          <div class="scene-bubble" id="sceneBubble" aria-hidden="true"></div>
+          <div class="mood-chip" id="moodChip"><i></i><span>状态 · 精神饱满</span></div>
+
+          <div class="screens">
+            <!-- P0 开场 -->
+            <section class="screen is-active" data-screen="start">
+              <div class="start-head">
+                <p class="eyebrow">深夜 · 卧室</p>
+                <h1 class="start-title">今晚几点睡？</h1>
+                <p class="start-sub">你的选择，会决定今晚的故事</p>
+              </div>
+              <div class="start-foot">
+                <button class="btn btn--primary btn--block" id="btnStart" type="button">开始体验</button>
+                <p class="micro">全程约 2 分钟 · 没有对错，只有消耗</p>
+              </div>
+            </section>
+
+            <!-- P1 选入睡时间 -->
+            <section class="screen" data-screen="time">
+              <div class="sheet">
+                <p class="eyebrow">第一步 · 选择入睡时间</p>
+                <h2 class="sheet-title">你打算几点上床？</h2>
+                <p class="sheet-sub">点一下时间，整间屋子会跟着变暗</p>
+                <div class="time-grid" id="timeGrid"></div>
+                <p class="time-hint" id="timeHint">选一个时间，看看今晚会变成什么样</p>
+                <button class="btn btn--primary btn--block" id="btnToQuiz" type="button" disabled>继续</button>
+              </div>
+            </section>
+
+            <!-- P2-P5 情景题 -->
+            <section class="screen" data-screen="quiz">
+              <div class="sheet sheet--quiz">
+                <div class="q-top">
+                  <div class="q-progress" id="qProgress"></div>
+                  <div class="q-energy" title="今晚剩余的精力">
+                    <span>精力</span>
+                    <i class="q-energy-track"><b id="energyFill" style="width:100%"></b></i>
+                  </div>
+                </div>
+                <h2 class="q-title" id="qTitle" aria-live="polite"></h2>
+                <div class="q-options" id="qOptions"></div>
+              </div>
+            </section>
+
+            <!-- P6 通行证 -->
+            <section class="screen screen--result" data-screen="result">
+              <div class="result-head">
+                <p class="eyebrow">今晚的答案</p>
+                <h2 class="result-title">我的早睡通行证</h2>
+              </div>
+              <div class="card-holder" id="cardHolder"></div>
+              <div class="result-actions">
+                <button class="btn btn--ghost" id="btnReplay" type="button">🔁 重新玩一次</button>
+                <button class="btn btn--primary" id="btnShare" type="button">📤 分享通行证</button>
+              </div>
+            </section>
+          </div>
+
+          <div class="toast" id="toast" role="status"></div>
+        </div>
+      </div>
+      <p class="col-label"><span class="col-dot col-dot--right"></span>今晚几点睡 · 点击驱动</p>
+    </section>
+  </main>
+
+  <footer class="site-foot">左侧只做展示，右侧只记录这一次的选择 · 刷新即清空</footer>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="clipEyeL"><ellipse cx="126" cy="128" rx="14" ry="11" /></clipPath>
+    <clipPath id="clipEyeR"><ellipse cx="174" cy="128" rx="14" ry="11" /></clipPath>
+  </defs>
+</svg>
+
+<script src="js/app.js"></script>
+</body>
+</html>
